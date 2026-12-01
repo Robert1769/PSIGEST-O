@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+build/
+coverage/
+*.log
+
+# Ignorar copia duplicada e arquivo temporario
+/PsiGestao/
+Novo(a) Pasta de Trabalho do WPS Spreadsheets.et
